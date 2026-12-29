@@ -44,7 +44,7 @@ writeFileSync(to('data.json'), JSON.stringify({
   },
 }, null, 1) + '\n');
 writeFileSync(to('notes.json'), JSON.stringify(notes, null, 2) + '\n');
-writeFileSync(to('site.json'), JSON.stringify({ name: CHANNEL, aside: 'This is a demo. The people, the posts and the reactions are all made up.', umami: null, listed: true }, null, 2) + '\n');
+writeFileSync(to('site.json'), JSON.stringify({ name: CHANNEL, aside: 'This is a demo. The people, the posts and the reactions are all made up.', umami: { id: '11b656dd-34fe-420e-8b83-1c9761fa655b', host: 'lint-trap.evansundwick.com' }, listed: true }, null, 2) + '\n');
 
 // ---- pictures and emoji ----
 const font = (family, pkg, weight) => `@font-face{font-family:"${family}";font-weight:${weight};src:url(data:font/woff2;base64,${readFileSync(path.join(ROOT, `node_modules/@fontsource/${pkg}/files/${pkg}-latin-${weight}-normal.woff2`)).toString('base64')})}`;

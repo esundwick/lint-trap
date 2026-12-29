@@ -1,6 +1,9 @@
 {
   "name": "lint-trap",
   "aside": "This is a demo. The people, the posts and the reactions are all made up.",
-  "umami": null,
+  "umami": {
+    "id": "11b656dd-34fe-420e-8b83-1c9761fa655b",
+    "host": "lint-trap.evansundwick.com"
+  },
   "listed": true
 }

@@ -78,7 +78,8 @@ path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;vector-
 
 dialog{border:0;padding:18px 18px 22px;background:var(--photo);color:var(--ink);width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 30px 80px #000a}
 dialog::backdrop{background:#2a1809d9}
-dialog>img{display:block;margin:auto;max-width:100%;max-height:66dvh;height:auto}
+/* width:auto, or a tall picture keeps its full width while the height is capped, and stretches */
+dialog>img{display:block;margin:auto;max-width:100%;max-height:66dvh;width:auto;height:auto}
 dialog .cap b{font-size:23px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .acts>*{font:16px/1 var(--type);color:var(--ink);background:none;border:1.5px solid var(--ink);padding:15px 16px 12px;min-height:44px;text-decoration:none;cursor:pointer}

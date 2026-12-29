@@ -1,0 +1,2121 @@
+{
+ "channel": "lint-trap",
+ "generated": "2026-12-14 08:00:04",
+ "recentDays": 7,
+ "days": 180,
+ "recent": [
+  "1796931720.100000",
+  "1796764517.107919",
+  "1797119914.115838",
+  "1796818851.123757",
+  "1797028268.131676",
+  "1796648665.139595",
+  "1796721179.155433",
+  "1797162462.147514",
+  "1796841847.187109",
+  "1796891596.163352",
+  "1796983550.179190",
+  "1797089193.171271",
+  "1797192624.195028",
+  "1796683841.202947",
+  "1796747955.218785",
+  "1796912338.210866",
+  "1797009709.234623",
+  "1797066152.226704",
+  "1797154206.242542",
+  "1796671737.266299",
+  "1796752951.282137",
+  "1796802923.250461",
+  "1796940434.274218",
+  "1797081220.258380",
+  "1796993328.290056",
+  "1796832665.297975",
+  "1796901999.313813",
+  "1797093622.305894"
+ ],
+ "posts": [
+  {
+   "ts": "1796931720.100000",
+   "by": "marguerite",
+   "at": "2026-12-10 19:42:00",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796931720.100000.png",
+   "total": 12,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "honk",
+     3
+    ],
+    [
+     "alphabet-tile-h",
+     1
+    ],
+    [
+     "alphabet-tile-o",
+     1
+    ],
+    [
+     "alphabet-tile-n",
+     1
+    ],
+    [
+     "alphabet-tile-k",
+     1
+    ],
+    [
+     "bread",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796764517.107919",
+   "by": "big carl",
+   "at": "2026-12-08 21:15:17",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796764517.107919.png",
+   "total": 9,
+   "reactions": [
+    [
+     "wheeze",
+     6
+    ],
+    [
+     "dead-of-this",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1795034694.432598",
+   "by": "tamsin",
+   "at": "2026-11-18 20:44:54",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795034694.432598.png",
+   "total": 8,
+   "reactions": [
+    [
+     "loaf",
+     7
+    ],
+    [
+     "bread",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795508275.377165",
+   "by": "horsefax",
+   "at": "2026-11-24 08:17:55",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795508275.377165.png",
+   "total": 8,
+   "reactions": [
+    [
+     "pigeon-boss",
+     6
+    ],
+    [
+     "saluting_face",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796329016.321732",
+   "by": "oswin",
+   "at": "2026-12-03 20:16:56",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796329016.321732.png",
+   "total": 8,
+   "reactions": [
+    [
+     "ghost-yes",
+     6
+    ],
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1797119914.115838",
+   "by": "dj tupperware",
+   "at": "2026-12-12 23:58:34",
+   "text": "rent is due on the 1st",
+   "links": [],
+   "permalink": null,
+   "image": "1797119914.115838.png",
+   "total": 8,
+   "reactions": [
+    [
+     "trash-hands",
+     7
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1793903212.543464",
+   "by": "tamsin",
+   "at": "2026-11-05 18:26:52",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1793903212.543464.png",
+   "total": 7,
+   "reactions": [
+    [
+     "saluting_face",
+     4
+    ],
+    [
+     "wheeze",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1794582953.488031",
+   "by": "nils",
+   "at": "2026-11-13 15:15:53",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794582953.488031.png",
+   "total": 7,
+   "reactions": [
+    [
+     "snail-party",
+     5
+    ],
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1795195811.440517",
+   "by": "marguerite",
+   "at": "2026-11-20 17:30:11",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795195811.440517.png",
+   "total": 7,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "egg-panic",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1796818851.123757",
+   "by": "horsefax",
+   "at": "2026-12-09 12:20:51",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796818851.123757.png",
+   "total": 7,
+   "reactions": [
+    [
+     "wheeze",
+     7
+    ]
+   ]
+  },
+  {
+   "ts": "1797028268.131676",
+   "by": "oswin",
+   "at": "2026-12-11 22:31:08",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797028268.131676.png",
+   "total": 7,
+   "reactions": [
+    [
+     "moon-side-eye",
+     5
+    ],
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1794344650.495950",
+   "by": "beans",
+   "at": "2026-11-10 21:04:10",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794344650.495950.png",
+   "total": 6,
+   "reactions": [
+    [
+     "wheeze",
+     5
+    ],
+    [
+     "ghost-yes",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795710132.385084",
+   "by": "marguerite",
+   "at": "2026-11-26 16:22:12",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795710132.385084.png",
+   "total": 6,
+   "reactions": [
+    [
+     "wheeze",
+     5
+    ],
+    [
+     "dead-of-this",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796456473.329651",
+   "by": "marguerite",
+   "at": "2026-12-05 07:41:13",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796456473.329651.png",
+   "total": 6,
+   "reactions": [
+    [
+     "wheeze",
+     6
+    ]
+   ]
+  },
+  {
+   "ts": "1796648665.139595",
+   "by": "marguerite",
+   "at": "2026-12-07 13:04:25",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796648665.139595.png",
+   "total": 6,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "ghost-yes",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796721179.155433",
+   "by": "big carl",
+   "at": "2026-12-08 09:12:59",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796721179.155433.png",
+   "total": 6,
+   "reactions": [
+    [
+     "wheeze",
+     5
+    ],
+    [
+     "wizard-says-no",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797162462.147514",
+   "by": "tamsin",
+   "at": "2026-12-13 11:47:42",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797162462.147514.png",
+   "total": 6,
+   "reactions": [
+    [
+     "knife-crab",
+     6
+    ]
+   ]
+  },
+  {
+   "ts": "1794091149.551383",
+   "by": "marguerite",
+   "at": "2026-11-07 22:39:09",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794091149.551383.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     5
+    ]
+   ]
+  },
+  {
+   "ts": "1794699687.503869",
+   "by": "dj tupperware",
+   "at": "2026-11-14 23:41:27",
+   "text": "quick poll. if a voice in the crawlspace says “finally,” is that a landlord thing or a tenant thing",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 5,
+   "reactions": [
+    [
+     "trash-hands",
+     3
+    ],
+    [
+     "dead-of-this",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1794905908.448436",
+   "by": "oswin",
+   "at": "2026-11-17 08:58:28",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794905908.448436.png",
+   "total": 5,
+   "reactions": [
+    [
+     "burnt-toast",
+     3
+    ],
+    [
+     "dead-of-this",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1795691026.400922",
+   "by": "tamsin",
+   "at": "2026-11-26 11:03:46",
+   "text": "my aunt asked what i do for work again and this time i just said “boats.” we’ll see how that goes",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     1
+    ],
+    [
+     "alphabet-tile-b",
+     1
+    ],
+    [
+     "alphabet-tile-o",
+     1
+    ],
+    [
+     "alphabet-tile-a",
+     1
+    ],
+    [
+     "alphabet-tile-t",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795787129.393003",
+   "by": "big carl",
+   "at": "2026-11-27 13:45:29",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795787129.393003.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "worm",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796399567.345489",
+   "by": "big carl",
+   "at": "2026-12-04 15:52:47",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796399567.345489.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ],
+    [
+     "dead-of-this",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796841847.187109",
+   "by": "dj tupperware",
+   "at": "2026-12-09 18:44:07",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796841847.187109.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ],
+    [
+     "wizard-says-no",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796891596.163352",
+   "by": "nils",
+   "at": "2026-12-10 08:33:16",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796891596.163352.png",
+   "total": 5,
+   "reactions": [
+    [
+     "egg-panic",
+     3
+    ],
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796983550.179190",
+   "by": "horsefax",
+   "at": "2026-12-11 10:05:50",
+   "text": "new poster for the office",
+   "links": [],
+   "permalink": null,
+   "image": "1796983550.179190.png",
+   "total": 5,
+   "reactions": [
+    [
+     "frog-approves",
+     5
+    ]
+   ]
+  },
+  {
+   "ts": "1797089193.171271",
+   "by": "beans",
+   "at": "2026-12-12 15:26:33",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797089193.171271.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "burnt-toast",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797192624.195028",
+   "by": "marguerite",
+   "at": "2026-12-13 20:10:24",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797192624.195028.png",
+   "total": 5,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ],
+    [
+     "dead-of-this",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1793693323.567221",
+   "by": "big carl",
+   "at": "2026-11-03 08:08:43",
+   "text": "voted. got the sticker. put the sticker on the dog. the dog is now insufferable about local zoning",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 4,
+   "reactions": [
+    [
+     "loaf",
+     2
+    ],
+    [
+     "ballot_box_with_ballot",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1793733146.559302",
+   "by": "horsefax",
+   "at": "2026-11-03 19:12:26",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1793733146.559302.png",
+   "total": 4,
+   "reactions": [
+    [
+     "ghost-yes",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1794398984.511788",
+   "by": "big carl",
+   "at": "2026-11-11 12:09:44",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794398984.511788.png",
+   "total": 4,
+   "reactions": [
+    [
+     "moon-side-eye",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1794480421.519707",
+   "by": "marguerite",
+   "at": "2026-11-12 10:47:01",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794480421.519707.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1795299165.456355",
+   "by": "horsefax",
+   "at": "2026-11-21 22:12:45",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795299165.456355.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1795332979.472193",
+   "by": "beans",
+   "at": "2026-11-22 07:36:19",
+   "text": "i’ve started saying “just as the prophecy foretold” when the bus is late and people are giving me SO much room",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 4,
+   "reactions": [
+    [
+     "wizard-says-no",
+     3
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795610240.416760",
+   "by": "dj tupperware",
+   "at": "2026-11-25 12:37:20",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795610240.416760.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ],
+    [
+     "frog-approves",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795895403.408841",
+   "by": "beans",
+   "at": "2026-11-28 19:50:03",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795895403.408841.png",
+   "total": 4,
+   "reactions": [
+    [
+     "egg-panic",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1796167230.337570",
+   "by": "dj tupperware",
+   "at": "2026-12-01 23:20:30",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796167230.337570.png",
+   "total": 4,
+   "reactions": [
+    [
+     "moon-side-eye",
+     3
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796207404.353408",
+   "by": "nils",
+   "at": "2026-12-02 10:30:04",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796207404.353408.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ],
+    [
+     "frog-approves",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796580561.361327",
+   "by": "tamsin",
+   "at": "2026-12-06 18:09:21",
+   "text": "the new neighbour owns a trampoline and a saxophone. i’m keeping an eye on this",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 4,
+   "reactions": [
+    [
+     "honk",
+     2
+    ],
+    [
+     "eyes",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796683841.202947",
+   "by": "oswin",
+   "at": "2026-12-07 22:50:41",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796683841.202947.png",
+   "total": 4,
+   "reactions": [
+    [
+     "burnt-toast",
+     3
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796747955.218785",
+   "by": "big carl",
+   "at": "2026-12-08 16:39:15",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796747955.218785.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1796912338.210866",
+   "by": "big carl",
+   "at": "2026-12-10 14:18:58",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796912338.210866.png",
+   "total": 4,
+   "reactions": [
+    [
+     "honk",
+     3
+    ],
+    [
+     "frog-approves",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797009709.234623",
+   "by": "marguerite",
+   "at": "2026-12-11 17:21:49",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797009709.234623.png",
+   "total": 4,
+   "reactions": [
+    [
+     "wheeze",
+     2
+    ],
+    [
+     "moon-side-eye",
+     1
+    ],
+    [
+     "dead-of-this",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797066152.226704",
+   "by": "tamsin",
+   "at": "2026-12-12 09:02:32",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797066152.226704.png",
+   "total": 4,
+   "reactions": [
+    [
+     "soup-time",
+     4
+    ]
+   ]
+  },
+  {
+   "ts": "1797154206.242542",
+   "by": "dj tupperware",
+   "at": "2026-12-13 09:30:06",
+   "text": "update: the loaf has risen. it is bigger than the bowl. i have closed the kitchen door",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 4,
+   "reactions": [
+    [
+     "egg-panic",
+     3
+    ],
+    [
+     "bread",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1793810717.583059",
+   "by": "beans",
+   "at": "2026-11-04 16:45:17",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1793810717.583059.png",
+   "total": 3,
+   "reactions": [
+    [
+     "frog-approves",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1793973480.575140",
+   "by": "dj tupperware",
+   "at": "2026-11-06 13:58:00",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1793973480.575140.png",
+   "total": 3,
+   "reactions": [
+    [
+     "wheeze",
+     2
+    ],
+    [
+     "burnt-toast",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1794216815.535545",
+   "by": "tamsin",
+   "at": "2026-11-09 09:33:35",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794216815.535545.png",
+   "total": 3,
+   "reactions": [
+    [
+     "burnt-toast",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1794774018.527626",
+   "by": "oswin",
+   "at": "2026-11-15 20:20:18",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794774018.527626.png",
+   "total": 3,
+   "reactions": [
+    [
+     "worm",
+     2
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1795098422.464274",
+   "by": "nils",
+   "at": "2026-11-19 14:27:02",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795098422.464274.png",
+   "total": 3,
+   "reactions": [
+    [
+     "trash-hands",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1795770877.424679",
+   "by": "nils",
+   "at": "2026-11-27 09:14:37",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1795770877.424679.png",
+   "total": 3,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1796074538.369246",
+   "by": "horsefax",
+   "at": "2026-11-30 21:35:38",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796074538.369246.png",
+   "total": 3,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1796671737.266299",
+   "by": "marguerite",
+   "at": "2026-12-07 19:28:57",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796671737.266299.png",
+   "total": 3,
+   "reactions": [
+    [
+     "wheeze",
+     3
+    ]
+   ]
+  },
+  {
+   "ts": "1796752951.282137",
+   "by": "horsefax",
+   "at": "2026-12-08 18:02:31",
+   "text": "my smoke alarm has been chirping every 40 seconds since october and at this point i’d miss him",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 3,
+   "reactions": [
+    [
+     "ghost-yes",
+     2
+    ],
+    [
+     "wheeze",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796802923.250461",
+   "by": "kevin from 2b",
+   "at": "2026-12-09 07:55:23",
+   "text": "it does lean",
+   "links": [],
+   "permalink": null,
+   "image": "1796802923.250461.png",
+   "total": 3,
+   "reactions": [
+    [
+     "wheeze",
+     2
+    ],
+    [
+     "burnt-toast",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796940434.274218",
+   "by": "nils",
+   "at": "2026-12-10 22:07:14",
+   "text": "they lost. to BIRDS",
+   "links": [
+    "https://en.wikipedia.org/wiki/Emu_War"
+   ],
+   "permalink": null,
+   "image": null,
+   "total": 3,
+   "reactions": [
+    [
+     "honk",
+     2
+    ],
+    [
+     "saluting_face",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797081220.258380",
+   "by": "oswin",
+   "at": "2026-12-12 13:13:40",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1797081220.258380.png",
+   "total": 3,
+   "reactions": [
+    [
+     "pigeon-boss",
+     2
+    ],
+    [
+     "eyes",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1794174694.590978",
+   "by": "nils",
+   "at": "2026-11-08 21:51:34",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794174694.590978.png",
+   "total": 2,
+   "reactions": [
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1794855336.480112",
+   "by": "kevin from 2b",
+   "at": "2026-11-16 18:55:36",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1794855336.480112.png",
+   "total": 2,
+   "reactions": [
+    [
+     "wheeze",
+     2
+    ]
+   ]
+  },
+  {
+   "ts": "1796993328.290056",
+   "by": "horsefax",
+   "at": "2026-12-11 12:48:48",
+   "text": "",
+   "links": [],
+   "permalink": null,
+   "image": "1796993328.290056.png",
+   "total": 2,
+   "reactions": [
+    [
+     "wheeze",
+     1
+    ],
+    [
+     "worm",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796832665.297975",
+   "by": "beans",
+   "at": "2026-12-09 16:11:05",
+   "text": "does anyone have a truck. no reason",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 1,
+   "reactions": [
+    [
+     "eyes",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1796901999.313813",
+   "by": "big carl",
+   "at": "2026-12-10 11:26:39",
+   "text": "sorry, wrong channel. but since you’re all here, does this soup smell normal",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 1,
+   "reactions": [
+    [
+     "soup-time",
+     1
+    ]
+   ]
+  },
+  {
+   "ts": "1797093622.305894",
+   "by": "beans",
+   "at": "2026-12-12 16:40:22",
+   "text": "ok what about two trucks",
+   "links": [],
+   "permalink": null,
+   "image": null,
+   "total": 1,
+   "reactions": [
+    [
+     "eyes",
+     1
+    ]
+   ]
+  }
+ ],
+ "standings": {
+  "authors": [
+   {
+    "name": "marguerite",
+    "total": 58,
+    "emoji": {
+     "wheeze": 41,
+     "honk": 3,
+     "alphabet-tile-h": 1,
+     "alphabet-tile-o": 1,
+     "alphabet-tile-n": 1,
+     "alphabet-tile-k": 1,
+     "bread": 1,
+     "egg-panic": 3,
+     "dead-of-this": 3,
+     "ghost-yes": 2,
+     "moon-side-eye": 1
+    }
+   },
+   {
+    "name": "big carl",
+    "total": 42,
+    "emoji": {
+     "wheeze": 22,
+     "dead-of-this": 5,
+     "wizard-says-no": 1,
+     "worm": 1,
+     "loaf": 2,
+     "ballot_box_with_ballot": 2,
+     "moon-side-eye": 4,
+     "honk": 3,
+     "frog-approves": 1,
+     "soup-time": 1
+    }
+   },
+   {
+    "name": "tamsin",
+    "total": 37,
+    "emoji": {
+     "loaf": 7,
+     "bread": 1,
+     "saluting_face": 4,
+     "wheeze": 4,
+     "knife-crab": 6,
+     "alphabet-tile-b": 1,
+     "alphabet-tile-o": 1,
+     "alphabet-tile-a": 1,
+     "alphabet-tile-t": 1,
+     "honk": 2,
+     "eyes": 2,
+     "soup-time": 4,
+     "burnt-toast": 3
+    }
+   },
+   {
+    "name": "horsefax",
+    "total": 36,
+    "emoji": {
+     "pigeon-boss": 6,
+     "saluting_face": 2,
+     "wheeze": 16,
+     "frog-approves": 5,
+     "ghost-yes": 6,
+     "worm": 1
+    }
+   },
+   {
+    "name": "dj tupperware",
+    "total": 33,
+    "emoji": {
+     "trash-hands": 10,
+     "wheeze": 10,
+     "dead-of-this": 2,
+     "wizard-says-no": 2,
+     "frog-approves": 1,
+     "moon-side-eye": 3,
+     "egg-panic": 3,
+     "bread": 1,
+     "burnt-toast": 1
+    }
+   },
+   {
+    "name": "oswin",
+    "total": 30,
+    "emoji": {
+     "ghost-yes": 6,
+     "wheeze": 6,
+     "moon-side-eye": 5,
+     "burnt-toast": 6,
+     "dead-of-this": 2,
+     "worm": 2,
+     "pigeon-boss": 2,
+     "eyes": 1
+    }
+   },
+   {
+    "name": "nils",
+    "total": 27,
+    "emoji": {
+     "snail-party": 5,
+     "wheeze": 12,
+     "egg-panic": 3,
+     "frog-approves": 1,
+     "trash-hands": 3,
+     "honk": 2,
+     "saluting_face": 1
+    }
+   },
+   {
+    "name": "beans",
+    "total": 24,
+    "emoji": {
+     "wheeze": 10,
+     "ghost-yes": 1,
+     "burnt-toast": 1,
+     "wizard-says-no": 3,
+     "egg-panic": 4,
+     "frog-approves": 3,
+     "eyes": 2
+    }
+   },
+   {
+    "name": "kevin from 2b",
+    "total": 5,
+    "emoji": {
+     "wheeze": 4,
+     "burnt-toast": 1
+    }
+   }
+  ],
+  "emoji": [
+   {
+    "name": "wheeze",
+    "total": 125,
+    "authors": [
+     [
+      "marguerite",
+      41
+     ],
+     [
+      "big carl",
+      22
+     ],
+     [
+      "horsefax",
+      16
+     ],
+     [
+      "nils",
+      12
+     ],
+     [
+      "dj tupperware",
+      10
+     ],
+     [
+      "beans",
+      10
+     ],
+     [
+      "oswin",
+      6
+     ],
+     [
+      "tamsin",
+      4
+     ],
+     [
+      "kevin from 2b",
+      4
+     ]
+    ],
+    "top": [
+     [
+      "1796818851.123757",
+      7
+     ],
+     [
+      "1796764517.107919",
+      6
+     ],
+     [
+      "1796456473.329651",
+      6
+     ]
+    ]
+   },
+   {
+    "name": "ghost-yes",
+    "total": 15,
+    "authors": [
+     [
+      "oswin",
+      6
+     ],
+     [
+      "horsefax",
+      6
+     ],
+     [
+      "marguerite",
+      2
+     ],
+     [
+      "beans",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796329016.321732",
+      6
+     ],
+     [
+      "1793733146.559302",
+      4
+     ],
+     [
+      "1796648665.139595",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "trash-hands",
+    "total": 13,
+    "authors": [
+     [
+      "dj tupperware",
+      10
+     ],
+     [
+      "nils",
+      3
+     ]
+    ],
+    "top": [
+     [
+      "1797119914.115838",
+      7
+     ],
+     [
+      "1794699687.503869",
+      3
+     ],
+     [
+      "1795098422.464274",
+      3
+     ]
+    ]
+   },
+   {
+    "name": "egg-panic",
+    "total": 13,
+    "authors": [
+     [
+      "beans",
+      4
+     ],
+     [
+      "marguerite",
+      3
+     ],
+     [
+      "nils",
+      3
+     ],
+     [
+      "dj tupperware",
+      3
+     ]
+    ],
+    "top": [
+     [
+      "1795895403.408841",
+      4
+     ],
+     [
+      "1795195811.440517",
+      3
+     ],
+     [
+      "1796891596.163352",
+      3
+     ]
+    ]
+   },
+   {
+    "name": "moon-side-eye",
+    "total": 13,
+    "authors": [
+     [
+      "oswin",
+      5
+     ],
+     [
+      "big carl",
+      4
+     ],
+     [
+      "dj tupperware",
+      3
+     ],
+     [
+      "marguerite",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1797028268.131676",
+      5
+     ],
+     [
+      "1794398984.511788",
+      4
+     ],
+     [
+      "1796167230.337570",
+      3
+     ]
+    ]
+   },
+   {
+    "name": "dead-of-this",
+    "total": 12,
+    "authors": [
+     [
+      "big carl",
+      5
+     ],
+     [
+      "marguerite",
+      3
+     ],
+     [
+      "dj tupperware",
+      2
+     ],
+     [
+      "oswin",
+      2
+     ]
+    ],
+    "top": [
+     [
+      "1796764517.107919",
+      3
+     ],
+     [
+      "1794699687.503869",
+      2
+     ],
+     [
+      "1794905908.448436",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "burnt-toast",
+    "total": 12,
+    "authors": [
+     [
+      "oswin",
+      6
+     ],
+     [
+      "tamsin",
+      3
+     ],
+     [
+      "beans",
+      1
+     ],
+     [
+      "dj tupperware",
+      1
+     ],
+     [
+      "kevin from 2b",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1794905908.448436",
+      3
+     ],
+     [
+      "1796683841.202947",
+      3
+     ],
+     [
+      "1794216815.535545",
+      3
+     ]
+    ]
+   },
+   {
+    "name": "frog-approves",
+    "total": 11,
+    "authors": [
+     [
+      "horsefax",
+      5
+     ],
+     [
+      "beans",
+      3
+     ],
+     [
+      "dj tupperware",
+      1
+     ],
+     [
+      "nils",
+      1
+     ],
+     [
+      "big carl",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796983550.179190",
+      5
+     ],
+     [
+      "1793810717.583059",
+      3
+     ],
+     [
+      "1795610240.416760",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "honk",
+    "total": 10,
+    "authors": [
+     [
+      "marguerite",
+      3
+     ],
+     [
+      "big carl",
+      3
+     ],
+     [
+      "tamsin",
+      2
+     ],
+     [
+      "nils",
+      2
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      3
+     ],
+     [
+      "1796912338.210866",
+      3
+     ],
+     [
+      "1796580561.361327",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "loaf",
+    "total": 9,
+    "authors": [
+     [
+      "tamsin",
+      7
+     ],
+     [
+      "big carl",
+      2
+     ]
+    ],
+    "top": [
+     [
+      "1795034694.432598",
+      7
+     ],
+     [
+      "1793693323.567221",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "pigeon-boss",
+    "total": 8,
+    "authors": [
+     [
+      "horsefax",
+      6
+     ],
+     [
+      "oswin",
+      2
+     ]
+    ],
+    "top": [
+     [
+      "1795508275.377165",
+      6
+     ],
+     [
+      "1797081220.258380",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "saluting_face",
+    "total": 7,
+    "authors": [
+     [
+      "tamsin",
+      4
+     ],
+     [
+      "horsefax",
+      2
+     ],
+     [
+      "nils",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1793903212.543464",
+      4
+     ],
+     [
+      "1795508275.377165",
+      2
+     ],
+     [
+      "1796940434.274218",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "wizard-says-no",
+    "total": 6,
+    "authors": [
+     [
+      "beans",
+      3
+     ],
+     [
+      "dj tupperware",
+      2
+     ],
+     [
+      "big carl",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1795332979.472193",
+      3
+     ],
+     [
+      "1796841847.187109",
+      2
+     ],
+     [
+      "1796721179.155433",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "knife-crab",
+    "total": 6,
+    "authors": [
+     [
+      "tamsin",
+      6
+     ]
+    ],
+    "top": [
+     [
+      "1797162462.147514",
+      6
+     ]
+    ]
+   },
+   {
+    "name": "snail-party",
+    "total": 5,
+    "authors": [
+     [
+      "nils",
+      5
+     ]
+    ],
+    "top": [
+     [
+      "1794582953.488031",
+      5
+     ]
+    ]
+   },
+   {
+    "name": "eyes",
+    "total": 5,
+    "authors": [
+     [
+      "tamsin",
+      2
+     ],
+     [
+      "beans",
+      2
+     ],
+     [
+      "oswin",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796580561.361327",
+      2
+     ],
+     [
+      "1797081220.258380",
+      1
+     ],
+     [
+      "1796832665.297975",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "soup-time",
+    "total": 5,
+    "authors": [
+     [
+      "tamsin",
+      4
+     ],
+     [
+      "big carl",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1797066152.226704",
+      4
+     ],
+     [
+      "1796901999.313813",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "worm",
+    "total": 4,
+    "authors": [
+     [
+      "oswin",
+      2
+     ],
+     [
+      "big carl",
+      1
+     ],
+     [
+      "horsefax",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1794774018.527626",
+      2
+     ],
+     [
+      "1795787129.393003",
+      1
+     ],
+     [
+      "1796993328.290056",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "bread",
+    "total": 3,
+    "authors": [
+     [
+      "marguerite",
+      1
+     ],
+     [
+      "tamsin",
+      1
+     ],
+     [
+      "dj tupperware",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      1
+     ],
+     [
+      "1795034694.432598",
+      1
+     ],
+     [
+      "1797154206.242542",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-o",
+    "total": 2,
+    "authors": [
+     [
+      "marguerite",
+      1
+     ],
+     [
+      "tamsin",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      1
+     ],
+     [
+      "1795691026.400922",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "ballot_box_with_ballot",
+    "total": 2,
+    "authors": [
+     [
+      "big carl",
+      2
+     ]
+    ],
+    "top": [
+     [
+      "1793693323.567221",
+      2
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-h",
+    "total": 1,
+    "authors": [
+     [
+      "marguerite",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-n",
+    "total": 1,
+    "authors": [
+     [
+      "marguerite",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-k",
+    "total": 1,
+    "authors": [
+     [
+      "marguerite",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1796931720.100000",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-b",
+    "total": 1,
+    "authors": [
+     [
+      "tamsin",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1795691026.400922",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-a",
+    "total": 1,
+    "authors": [
+     [
+      "tamsin",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1795691026.400922",
+      1
+     ]
+    ]
+   },
+   {
+    "name": "alphabet-tile-t",
+    "total": 1,
+    "authors": [
+     [
+      "tamsin",
+      1
+     ]
+    ],
+    "top": [
+     [
+      "1795691026.400922",
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

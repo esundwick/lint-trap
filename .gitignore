@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.wrangler/
+.DS_Store
+*.log
+.env*
+
+# made by the build from the board's folder
+/.generated/
+/public/media/
+/public/e/
+
+# somewhere to keep a real board, if it has to live in here
+/board/

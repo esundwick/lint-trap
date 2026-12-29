@@ -1,6 +1,6 @@
 # lint-trap
 
-A group chat's best posts of the week, pinned to a corkboard as overexposed polaroids. Reactions turn into die-cut stickers, someone scrawls a note underneath, and a whiteboard keeps track of who's been funny.
+A group chat's best posts of the week. Reactions turn into stickers (even custom ones!), someone scrawls a note underneath, and a whiteboard keeps track of who's been funny over the past six months.
 
 ![The board: a goose in a hi-vis vest has won the week](docs/board.jpg)
 
